@@ -214,6 +214,7 @@ Ikuti Aku: YouTube @mifada2543
 
 <img height="165" src="https://github-stats-extended.vercel.app/api?username=mifada2543&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mifada2543&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mifada2543&theme=tokyonight" />
 
 <br/>
 
